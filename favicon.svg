@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+ <defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#73e7e7"/><stop offset=".52" stop-color="#aa8cff"/><stop offset="1" stop-color="#ed82ca"/></linearGradient>
+  <clipPath id="c"><rect x="3" y="3" width="58" height="58" rx="18"/></clipPath>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <rect width="64" height="64" rx="20" fill="#080a14"/>
+ <image href="rahul-favicon-portrait.png" x="3" y="3" width="58" height="58" preserveAspectRatio="xMidYMid slice" clip-path="url(#c)"/>
+ <rect x="2.5" y="2.5" width="59" height="59" rx="18.5" fill="none" stroke="url(#g)" stroke-width="2.5" filter="url(#glow)"/>
+</svg>
